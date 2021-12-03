@@ -1,0 +1,51 @@
+One aspect of gameplay that has been altered by EnhancedCraft is the Hard Difficulty. Traditionally, for any moderately skilled player willing to play Hard Difficulty, the game doesn't even feel very difficult anymore. However, with minor tweaks and buffs to the game, EnhancedCraft made Hard Difficulty actually hard.
+
+## The Undead.
+First and foremost, are your standard zombies. For most experienced players, zombies are a breeze to deal with even with only iron armor on vanilla hard difficulty. In EnhancedCraft's Hard Difficulty, however, this is no longer the case. Zombies can spawn with enchanted diamond gear, extremely damaging swords, or status effects. Zombies in Hard Difficulty now have a 25% chance to spawn as a "hard-mode zombie". Hard-mode zombies are substantially harder to outrun, out-damage, and neutralize. If zombies don't spawn as a "hard-mode zombie", they will still most likely spawn with a generic weapon or a set of armor.
+
+### The Tank Zombie
+<img src=https://i.imgur.com/L3ktRHk.png alt="Tank Zombie" width="1280"/>
+
+- Health: 50❤️
+
+- Weapon: Diamond Sword (Sharpness I - III)
+
+- Off-hand: Shield (Unbreaking III)
+
+- Armor: Diamond Armor (can come randomly with enchantments)
+
+- Speed: Moderate
+
+This hard-mode zombie is no joke. Getting rid of a Tank Zombie is extremely difficult due to the increased health, armor, and speed of this zombie. However, defeating one of these zombies early-game may prove to be useful, as they have a small chance of dropping their gear.
+
+### The Furious Zombie
+
+<img src=https://i.imgur.com/u1JK6x6.png alt="Furious Zombie" width="1280"/>
+
+- Health: 20❤️
+
+- Weapon: Netherite Sword (Sharpness IV, Strength I)
+
+- Armor: Iron Chestplate
+
+- Speed: Moderate
+
+RUN FOR YOUR LIFE. This zombie deals an insane amount of damage with his Netherite Sword, and can end your life in a snap if the player doesn't pay attention! Make sure to kill these zombies fast, as what they gain in raw damage, they lose in defense.
+
+### The Scout Zombie
+
+<img src=https://i.imgur.com/1tGA6V1.png alt="Scout Zombie" width="1280"/>
+
+- Health: 20❤️
+
+- Weapon: None
+
+- Armor: None
+
+- Speed: Sprint!
+
+- Special: Always picks up loot.
+
+This pesky zombie sprints faster than most mobs in the vanilla game and can typically keep up with a normal player's sprint. Due to this hard-mode zombie's incredible speed, landing damaging hits will prove quite difficult to the player, especially during the early game when the player has less defense and resources to defend themselves against a sprinting zombie. Most importantly of all, DO NOT EVER DROP WEAPONS OR ARMOR WHEN DEALING WITH THESE ZOMBIES. Scout Zombies can pick up nearby loot, which will turn this otherwise unassuming sprinter into a spawn of hell.
+
+[TO BE FINISHED :)]
