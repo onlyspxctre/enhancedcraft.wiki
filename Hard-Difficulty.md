@@ -1,10 +1,10 @@
-One aspect of gameplay that has been altered by EnhancedCraft is the Hard Difficulty. Traditionally, for any moderately skilled player willing to play Hard Difficulty, the game doesn't even feel very difficult anymore. However, with minor tweaks and buffs to the game, EnhancedCraft made Hard Difficulty actually hard.
+One aspect of gameplay that has been altered by EnhancedCraft is the Hard Difficulty. Traditionally, for any moderately skilled player willing to play the game Hard Difficulty, the game doesn't even feel very difficult anymore. However, with minor tweaks and buffs to the game, EnhancedCraft made Hard Difficulty actually hard.
 
 ## The Undead.
-First and foremost, are your standard zombies. For most experienced players, zombies are a breeze to deal with even with only iron armor on vanilla hard difficulty. In EnhancedCraft's Hard Difficulty, however, this is no longer the case. Zombies can spawn with enchanted diamond gear, extremely damaging swords, or status effects. Zombies in Hard Difficulty now have a 25% chance to spawn as a "hard-mode zombie". Hard-mode zombies are substantially harder to outrun, out-damage, and neutralize. If zombies don't spawn as a "hard-mode zombie", they will still most likely spawn with a generic weapon or a set of armor.
+First and foremost, are your standard zombies. For most experienced players, zombies are a breeze to deal with even with only iron armor on vanilla hard difficulty. In EnhancedCraft's Hard Difficulty, however, this is no longer the case. Zombies can spawn with enchanted diamond gear, extremely damaging swords, or status effects. Zombies in Hard Difficulty now have a 25% chance to spawn as a "hard-mode zombie". Hard-mode zombies are substantially harder to outrun, out-damage, and neutralize. If zombies don't spawn as a "hard-mode zombie", they will still most likely spawn with a generic weapon or a set of generic armor.
 
 ### The Tank Zombie
-<img src=https://i.imgur.com/L3ktRHk.png alt="Tank Zombie" width="1280"/>
+<img src=https://i.imgur.com/goz0JGH.png alt="Tank Zombie" width="1280"/>
 
 - Health: 50❤️
 
