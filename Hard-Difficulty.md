@@ -63,21 +63,21 @@ This pesky zombie sprints faster than most mobs in the vanilla game and can typi
 The Berserker Zombie runs fast, deals damage, and is armored. This variant of the zombie is extremely scary in almost every scenario, even with a shield. Since zombies can disable shields with an axe, the shield will become useless if the player cannot out-maneuver this zombie.
 
 ## Spooky Scary Skeletons
-[INSERT IMAGE HERE]
+<img src=https://i.imgur.com/umxZJXm.png alt="Group of Skeletons" width="1280"/>
 Ah yes, the infamous skeleton. An annoying mob to deal with in various scenarios even in vanilla, the skeleton has been made slightly more deadly with a couple of tweaks in EnhancedCraft's Hard Difficulty.
 
 ### Charged Arrows
 Skeletons now have a chance to shoot charged arrows! These arrows deal extra damage, even through armor. Skeletons with bows are more likely to shoot a charged arrow, but regardless they still become even more of an annoyance to deal with, especially early-game.
 
 ### Melee Skeletons
-[INSERT IMAGE HERE]
+<img src=https://i.imgur.com/nLsycXH.png alt="Skeleton with Axe" width="1280"/>
 Skeletons now have a chance to spawn with a generic sword or axe! Skeletons run significantly faster than normal zombies when holding a melee weapon, and are extremely deadly when up close without a shield.
 
-Wither Skeletons have also been given five extra hearts (30 health) in Hard Difficulty, to give Nether Fortresses a new level of difficulty.
-[INSERT IMAGE HERE]
+Wither Skeletons have also been given five extra hearts (30❤️) in Hard Difficulty, to give Nether Fortresses a new level of difficulty.
+<img src=https://i.imgur.com/ODft1Yig.png alt="Wither Skeleton" width="1280"/>
 
 ### Crossbow-Wielders
-[INSERT IMAGE HERE]
+<img src=https://i.imgur.com/Vy2915W.png alt="Skeleton with Crossbow" width="1280"/>
 Skeletons can now also spawn with crossbows! In vanilla, skeletons do not have AI to use the crossbow, as skeletons will just use the crossbow as if it were holding a melee weapon. However, not only can skeletons now use crossbows, the crossbow AI for both pillagers and skeletons have been improved, and their strafing patterns will make hitting them with a melee or ranged weapon harder!
 
 [TO BE FINISHED :)]
