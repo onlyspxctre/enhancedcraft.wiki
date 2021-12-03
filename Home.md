@@ -3,7 +3,7 @@ Welcome to the official EnhancedCraft wiki, the center for all additions, change
 EnhancedCraft is a mod made to enhance every aspect of the Minecraft experience, including new items, armor, tools, weapons, mobs, tweaks, quality-of-life changes, parity fixes, and more!
 
 #### Overview
-TBD
+- [EnhancedCraft's Hard Difficulty](https://github.com/spxctreofficial/enhancedcraft/wiki/Hard-Difficulty "Hard Difficulty")
 
 #### Dependencies
 
