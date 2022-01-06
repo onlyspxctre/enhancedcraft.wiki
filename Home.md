@@ -12,9 +12,18 @@ EnhancedCraft is a mod made to enhance every aspect of the Minecraft experience,
 </div>
 <br>
 
-I also highly recommend installing the [Mod Menu](https://modrinth.com/mod/modmenu "Download") by Prospector, which will display all of your installed mods, including EnhancedCraft.
+I also highly recommend installing the [Mod Menu](https://modrinth.com/mod/modmenu "Download") by Prospector, which will display all of your installed mods, including EnhancedCraft. _By default, the mod already bundles [Mod Menu](https://modrinth.com/mod/modmenu "Download") and a couple other dependencies that are required for the mod to load correctly, so the only mod you should theoretically need to install is Fabric API._
 
 #### Download
+
+##### Official Releases
 [Modrinth (recommended)](https://modrinth.com/mod/enhancedcraft "Download")
 
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/enhancedcraft/ "Download")
+
+##### Custom Launchers
+
+EnhancedCraft can be found and installed from the CurseForge launcher.
+
+##### Bleeding Edge Builds
+If you are a beta tester or want the most bleeding edge of builds, you can download the build artifacts found in the project's [GitHub Actions workflow](https://github.com/spxctreofficial/enhancedcraft/actions/workflows/gradle-j17.yml "Go"). However, keep in mind that these builds are very unstable, and may have many bugs and incomplete features.
