@@ -1,3 +1,5 @@
+<div style="text-align: center;">
+
 Welcome to the official EnhancedCraft wiki, the center for all additions, changes, features, and more that have been added in EnhancedCraft!
 
 EnhancedCraft is a mod made to enhance every aspect of the Minecraft experience, including new items, armor, tools, weapons, mobs, tweaks, quality-of-life changes, parity fixes, and more!
@@ -32,3 +34,5 @@ Keep in mind that you may still have to download Fabric API separately.
 
 ##### Bleeding Edge Builds
 If you are a beta tester or want the most bleeding edge of builds, you can download the build artifacts found in the project's [GitHub Actions workflow](https://github.com/spxctreofficial/enhancedcraft/actions/workflows/gradle-j17.yml "Go"). However, keep in mind that these builds are very unstable, and may have many bugs and incomplete features.
+
+</div>
