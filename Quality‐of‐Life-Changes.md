@@ -4,6 +4,7 @@ In addition to new items, blocks, and mobs, EnhancedCraft also includes a number
 ### Chipped Anvils
 
 > With each use, an anvil has a 12% chance to become damaged – degrading one stage at a time, first becoming chipped, then damaged, then eventually destroyed. An anvil typically survives for 25 uses on average or approximately one use per 1.24 iron ingots used in crafting the anvil.
+
 EnhancedCraft adds the ability to craft anvils with Copper Ingots and Blocks of Copper. The end result is a Chipped Anvil (one quality down from the pristine normal Anvil).
 
 ### Old Piglin Bartering
